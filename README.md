@@ -14,7 +14,7 @@ Grado Superior en ASIR. Me interesan la seguridad ofensiva, la IA y la nube.
 
 **Tecnologías:** Java, Spring Boot, Python, C, JavaScript, Node.js, PostgreSQL, MySQL, Docker, Git
 
-**Idiomas:** español (Nativo), inglés (B2)
+**Idiomas:** español (nativo), inglés (B2)
 
 **Contacto:** [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-carlos-hernamp%C3%A9rez-moreno-77b717263/)
 
@@ -35,6 +35,6 @@ Interested in offensive security, AI and cloud.
 
 **Tech:** Java, Spring Boot, Python, C, JavaScript, Node.js, PostgreSQL, MySQL, Docker, Git
 
-**Languages:** Spanish, English (B2)
+**Languages:** Spanish (native), English (B2)
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-carlos-hernamp%C3%A9rez-moreno-77b717263/)
