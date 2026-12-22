@@ -16,7 +16,7 @@ Grado Superior en ASIR. Me interesan la seguridad ofensiva, la IA y la nube.
 
 **Idiomas:** español (nativo), inglés (B2)
 
-**Contacto:** [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-carlos-hernamp%C3%A9rez-moreno-77b717263/)
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/jose-carlos-hernamperez/)
 
 ---
 
@@ -37,4 +37,4 @@ Interested in offensive security, AI and cloud.
 
 **Languages:** Spanish (native), English (B2)
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-carlos-hernamp%C3%A9rez-moreno-77b717263/)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/jose-carlos-hernamperez/)
