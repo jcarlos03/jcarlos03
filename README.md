@@ -5,6 +5,12 @@
 Estudiante de 3º de Ingeniería de la Ciberseguridad en la URJC (Madrid), con
 Grado Superior en ASIR. Me interesan la seguridad ofensiva, la IA y la nube.
 
+**Proyecto propio**
+
+- [bolaprobe](https://github.com/jcarlos03/bolaprobe):
+  herramienta en Python que comprueba si un usuario de una API puede leer, cambiar o borrar
+  datos de otro (BOLA/IDOR).
+
 **Proyectos en equipo**
 
 - [Mini-SOC](https://github.com/org-software-ciber-2627/software-ciber-2627):
@@ -29,6 +35,12 @@ Grado Superior en ASIR. Me interesan la seguridad ofensiva, la IA y la nube.
 Third-year Cybersecurity Engineering student at URJC (Madrid), with a prior
 higher vocational degree in systems and network administration (ASIR).
 Interested in offensive security, AI and cloud.
+
+**Personal project**
+
+- [bolaprobe](https://github.com/jcarlos03/bolaprobe):
+  Python tool that checks whether one API user can read, change or delete another user's
+  data (BOLA/IDOR).
 
 **Team projects**
 
