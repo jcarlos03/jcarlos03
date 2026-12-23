@@ -9,7 +9,7 @@ Grado Superior en ASIR. Me interesan la seguridad ofensiva, la IA y la nube.
 
 - [Mini-SOC](https://github.com/org-software-ciber-2627/software-ciber-2627):
   en el módulo SIEM, integración del servicio y persistencia de eventos y alertas en PostgreSQL.
-- [Hospédate](https://github.com/DWS-2026/project-grupo-12):
+- Hospédate:
   panel de administración y API REST de una web de reservas de hotel.
 
 **CTF:** top 9 en Talent4Cyber 2026 con el equipo Hack4DEF
@@ -34,7 +34,7 @@ Interested in offensive security, AI and cloud.
 
 - [Mini-SOC](https://github.com/org-software-ciber-2627/software-ciber-2627):
   service integration and PostgreSQL persistence of events and alerts in the SIEM module.
-- [Hospédate](https://github.com/DWS-2026/project-grupo-12):
+- Hospédate:
   admin panel and REST API for a hotel booking site.
 
 **CTF:** top 9 at Talent4Cyber 2026 with team Hack4DEF
